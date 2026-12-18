@@ -1,12 +1,18 @@
 # hamdGAI
 
-<div align="center">
+The architecture combines Python-based orchestration with PyTorch compute operations, structured configuration, retrieval pipelines, and infrastructure automation.
 
-# Hybrid Agent Intelligence & AMD Compute Architecture
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/anticipatedd/hamdgai?utm_source=readme&utm_medium=badge)
+
+Its engineering direction is to provide a foundation for dependable AI systems that can be extended, tested, monitored, and deployed across suitable computing environments.
+
+[![Architecture diagram of anticipatedd/hamdgai](https://gitdiagram.com/anticipatedd/hamdgai/diagram.png)](https://gitdiagram.com/anticipatedd/hamdgai?utm_source=readme&utm_medium=picture)
+
+## Hybrid Agent Intelligence & AMD Compute Architecture
 
 **An extensible AI agent framework integrating intelligent execution, grounded retrieval, AMD ROCm acceleration, and enterprise-oriented observability.**
 
-<br/>
+<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![AMD](https://img.shields.io/badge/AMD-ROCm-ED1C24?logo=amd&logoColor=white)
@@ -18,17 +24,15 @@
 
 **Designed for modularity. Built for verifiable engineering.**
 
-</div>
+<br/>
 
----
 
 ## 🚀 Project Overview
 
 **hamdGAI** is a modular AI agent and compute framework designed to bring together controlled agent execution, retrieval-augmented generation (RAG), AMD GPU computation, and operational monitoring.
 
-The architecture combines Python-based orchestration with PyTorch compute operations, structured configuration, retrieval pipelines, and infrastructure automation.
+<div/>
 
-Its engineering direction is to provide a foundation for dependable AI systems that can be extended, tested, monitored, and deployed across suitable computing environments.
 
 ## 🧠 Core Technology Domains
 
