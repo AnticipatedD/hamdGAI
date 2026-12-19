@@ -1,0 +1,20 @@
+{
+  "name": "hamdGAI",
+  "description": "Design and build skills from hamdGAI.",
+  "owner": {
+    "name": "Md Abul Hossain",
+    "url": "https://github.com/AnticipatedD/hamdGAI"
+  },
+  "plugins": [
+    {
+      "name": "nateherk-design",
+      "source": "./plugins/nateherk-design",
+      "description": "scroll-craft: build a premium, scroll-driven interactive landing page. Scroll becomes the timeline, and the page verifies its own contrast, motion and accessibility by screenshotting itself.",
+      "version": "0.3.1",
+      "author": {
+        "name": "AnticipatedD"
+      },
+      "license": "MIT"
+    }
+  ]
+}
