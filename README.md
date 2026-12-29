@@ -31,7 +31,7 @@ Its engineering direction is to provide a foundation for dependable AI systems t
 
 **hamdGAI** is a modular AI agent and compute framework designed to bring together controlled agent execution, retrieval-augmented generation (RAG), AMD GPU computation, and operational monitoring.
 
-<div/>
+</div>
 
 
 ## 🧠 Core Technology Domains
@@ -95,7 +95,7 @@ The long-term objective is to evolve hamdGAI into a robust, extensible AI infras
 | Variable Name | Description | Default / Example |
 | :--- | :--- | :--- |
 | `AGENT_MAX_STEPS` | Maximum recursive execution loop steps for agents | `10` |
-| `ROCM_API_KEY` | Authentication key for ROCm service bindings | `rocm_sec_key_123` |
+| `ROCM_API_KEY` | Authentication key for ROCm service bindings | `rocm_sec_key_76E3FEA036E34AA1A242C468667DD5E6166284` |
 | `PROMETHEUS_PORT` | Port exposed for operational metrics collection | `9090` |
 | `AI_SEARCH_CONN_ID` | Azure AI Search Connection Identifier | `search_conn_01` |
 | `AZURE_SUBSCRIPTION_ID` | Azure Subscription GUID for deployment scripts | `00000000-0000-0000-0000-000000000000` |
@@ -112,9 +112,9 @@ pip install -r requirements-lock.txt
 ```
 ### 2. Running Tests
 Run the complete test suite (includes CPU fallback tests for GPU acceleration routines):
-`bash
+```bash
 pytest tests/ -v --cov=. --cov-fail-under=60
-`
+```
 ### 3. Smoke Test
 Run the core agent runtime loop:
 `bash
@@ -122,10 +122,10 @@ python hamdGAI_init.py
 `
 ### 4. Health Check
 Start the FastAPI app and query the health endpoint:
-`bash
+```bash
 uvicorn health:app --reload
 curl http://localhost:8000/health
-` 
+``` 
 
 ---
 
@@ -224,5 +224,4 @@ hamdGAI is designed to evolve into a modular, production-oriented AI infrastruct
 ---
 
 # License & Citation 
-Copyright © 2026 MD ABUL HOSSAIN. All Rights Reserved.  
-Distributed under the MIT License. See [Looks like the result wasn't safe to show. Let's switch things up and try something else!] for details.
+Copyright © 2026 Md Abul Hossain. Distributed under the MIT License. See [LICENSE](LICENSE) for details.
