@@ -1,4 +1,5 @@
-# hamdGAI
+# hamdGAI 
+Available now as a plug-and-play AI agent skill on [Agensi.io](https://www.agensi.io/creators/md-abul-hossain)
 
 The architecture combines Python-based orchestration with PyTorch compute operations, structured configuration, retrieval pipelines, and infrastructure automation.
 
